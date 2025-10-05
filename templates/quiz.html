@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quiz</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Quiz do Curso</h1>
+<form method="POST">
+    {% for qid, q in quiz.items() %}
+        <p>{{q.question}}</p>
+        {% for opt in q.options %}
+            <input type="radio" name="{{qid}}" value="{{opt}}" required> {{opt}}<br>
+        {% endfor %}
+    {% endfor %}
+    <button type="submit">Enviar</button>
+</form>
+</body>
+</html>

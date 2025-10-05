@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Plataforma de Cursos</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Plataforma de Cursos de Tecnologia</h1>
+        <nav>
+            <a href="/login">Login</a> | <a href="/register">Registrar</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Cursos Disponíveis</h2>
+        <ul class="course-list">
+            {% for id, course in courses.items() %}
+            <li><a href="/course/{{id}}">{{course.title}}</a></li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>
+

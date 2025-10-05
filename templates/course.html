@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{course.title}}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>{{course.title}}</h1>
+        <a href="/dashboard">Voltar ao Dashboard</a>
+    </header>
+
+    <main>
+        <h2>Aulas</h2>
+        <ul class="lesson-list">
+            {% for lesson_id, lesson_name in course.lessons.items() %}
+            <li>
+                {{lesson_name}}
+                {% if progress.get(course_id) and lesson_id in progress.get(course_id) %}
+                    ✅ Concluída
+                {% else %}
+                    <a href="/complete/{{course_id}}/{{lesson_id}}">Marcar como concluída</a>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>

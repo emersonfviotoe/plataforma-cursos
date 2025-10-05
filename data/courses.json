@@ -1,0 +1,38 @@
+{
+  "python_basico": {
+    "title": "Python Básico",
+    "lessons": {
+      "1": "Introdução ao Python",
+      "2": "Variáveis e Tipos",
+      "3": "Estruturas de Controle"
+    },
+    "quiz": {
+      "1": {
+        "question": "Qual comando imprime na tela?",
+        "options": ["echo()", "print()", "show()", "display()"],
+        "answer": "print()"
+      },
+      "2": {
+        "question": "Qual tipo de dado é usado para números inteiros?",
+        "options": ["int", "str", "float", "bool"],
+        "answer": "int"
+      }
+    }
+  },
+  "web_dev": {
+    "title": "Desenvolvimento Web",
+    "lessons": {
+      "1": "HTML e CSS",
+      "2": "JavaScript Básico",
+      "3": "Projeto Final"
+    },
+    "quiz": {
+      "1": {
+        "question": "Qual tag define um parágrafo em HTML?",
+        "options": ["<p>", "<div>", "<h1>", "<span>"],
+        "answer": "<p>"
+      }
+    }
+  }
+}
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Olá, {{username}}</h1>
+        <a href="/">Sair</a>
+    </header>
+
+    <main>
+        <h2>Meus Cursos</h2>
+        <ul class="course-list">
+            {% for id, course in courses.items() %}
+            <li>
+                <a href="/course/{{id}}">{{course.title}}</a>
+                <span> - Progresso: {{progress.get(id)|length if progress.get(id) else 0}}/{{course.lessons|length}}</span>
+            </li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>
